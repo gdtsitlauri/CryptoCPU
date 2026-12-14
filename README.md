@@ -94,10 +94,6 @@ tool versions and source/binary hashes.
 
 - XEX encrypts instructions without an authentication tag. Modified ciphertext
   may decode into valid instructions, so an exception is not an integrity check.
-  [Crypto3DStackCPU](https://github.com/gdtsitlauri/Crypto3DStackCPU) continues this
-  research direction with a four-tier memory model, encrypted and authenticated
-  program images, and protected transfers between tiers. It has its own
-  implementation and validation.
 - Power, electromagnetic and other physical side channels are outside the
   evaluated threat model. Separate key inputs define an interface boundary;
   hardware provisioning and access control define physical key protection.
